@@ -142,13 +142,33 @@ with citations, unanswered logging, lead capture and analytics.
 
 ## Screenshots
 
-Real screenshots could not be captured in the build environment used for
-this first version (no usable headless browser was available there), so none
-are faked or embedded here. Run the frontend locally to see the landing page,
-dashboard, knowledge base, chats, leads and widget demo. A LinkedIn launch
-image and a captioned demo video are in `linkedin/` — the video is a
-captioned walkthrough graphic using the real demo flow and answers, not a
-screen recording, and it is labeled as such in the post caption file.
+Real screenshots of the running app with the clearly-labeled DEMO Grand Hotel
+seed data (1440×1000).
+
+### Landing page with live DEMO chat
+
+![Agentora landing page with DEMO chat answering a room-price question](screenshots/landing.png)
+
+### Owner dashboard overview
+
+![Agentora dashboard overview with chats, leads, unanswered and top questions](screenshots/dashboard.png)
+
+### Knowledge base
+
+![Agentora knowledge base with DEMO documents, text paste and PDF upload](screenshots/knowledge.png)
+
+### Leads captured from chat
+
+![Agentora leads page with a DEMO lead captured from chat](screenshots/leads.png)
+
+### Widget embed & live demo
+
+![Agentora widget embed code and live demo chat with source citation](screenshots/widget-demo.png)
+
+A LinkedIn launch image and a captioned demo video are also in `linkedin/` —
+the video is a captioned walkthrough graphic using the real demo flow and
+answers, not a screen recording, and it is labeled as such in the post
+caption file.
 
 ## Roadmap
 
