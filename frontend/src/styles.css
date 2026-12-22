@@ -1,0 +1,44 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;color:#0b1b3a;background:#eef5ff}
+a{color:#0066ff}button{cursor:pointer;font:inherit}
+.primary{background:linear-gradient(90deg,#0066ff,#00a3ff);color:#fff;border:0;border-radius:999px;padding:10px 20px;font-weight:700}
+.primary.big{padding:14px 26px;font-size:17px}.ghost{background:#fff;border:1px solid #bcd6ff;color:#0055cc;border-radius:999px;padding:9px 18px;font-weight:600}
+.ghost.big{padding:13px 24px}.ghost.danger{color:#c0392b}
+.landing{max-width:1240px;margin:auto;padding:24px}
+.nav{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:34px;font-weight:900;color:#0066ff}.logo span{color:#0b1b3a}.logo.light{color:#4db2ff}.logo.light span{color:#fff}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:56px 0 36px}
+.eyebrow{color:#0066ff;font-weight:800;letter-spacing:1px}
+.hero h1{font-size:64px;line-height:1.02;margin:10px 0}.hero h1 span{color:#0066ff}
+.sub{font-size:20px;line-height:1.55;color:#334a6b}.cta{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}
+.note{color:#5a718f}.hero-card,.card{background:#fff;border-radius:20px;padding:24px;box-shadow:0 14px 40px rgba(0,80,200,.14);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0}
+.icon{font-size:34px}.why{background:#06255c;color:#fff;border-radius:24px;padding:32px}
+.why ul{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;list-style:none;padding:0;font-size:18px}
+footer{text-align:center;padding:28px;color:#5a718f}
+.chat-box{border:2px solid #cfe5ff;border-radius:18px;overflow:hidden;background:#f7fbff}
+.chat-head{background:linear-gradient(90deg,#0055cc,#0099ff);color:#fff;padding:12px 16px;display:flex;justify-content:space-between;font-weight:700}
+.chat-head button{background:none;border:0;color:#fff;font-size:20px}
+.chat-msgs{padding:14px;display:flex;flex-direction:column;gap:10px;max-height:340px;overflow:auto}
+.msg{padding:10px 14px;border-radius:16px;max-width:88%;white-space:pre-wrap;line-height:1.45}
+.msg.assistant{background:#e3f0ff;align-self:flex-start}.msg.user{background:#0066ff;color:#fff;align-self:flex-end}
+.msg small{display:block;margin-top:6px;opacity:.75}
+.chat-form{display:flex;gap:8px;padding:10px;border-top:1px solid #dbeafe}
+.chat-form input{flex:1;padding:11px;border-radius:999px;border:1px solid #bcd6ff}
+.chat-form button{background:#0066ff;color:#fff;border:0;border-radius:999px;padding:10px 18px;font-weight:700}
+.chat-fab{position:fixed;right:22px;bottom:22px;background:#0066ff;color:#fff;border:0;border-radius:999px;padding:15px 22px;font-weight:800;box-shadow:0 12px 30px rgba(0,90,255,.35)}
+.auth-wrap{max-width:520px;margin:40px auto;padding:20px}.auth label,.card label{display:block;margin:14px 0;font-weight:600}
+.auth input,.auth select,.card input,.card textarea,.card select{width:100%;padding:12px;margin-top:6px;border:1px solid #bcd6ff;border-radius:12px;font:inherit}
+.error{background:#ffecec;color:#a00;padding:12px;border-radius:12px}.demo-box{background:#eef5ff;padding:14px;border-radius:12px;margin:16px 0}
+.dash{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+.dash aside{background:#06255c;color:#fff;padding:26px;display:flex;flex-direction:column;gap:10px}
+.biz-name{opacity:.9;line-height:1.4}.side{background:transparent;color:#dbeafe;border:0;text-align:left;padding:12px 14px;border-radius:12px;font-weight:600}
+.side.active,.side:hover{background:#0b4fa8;color:#fff}.dash main{padding:30px;max-width:1100px;width:100%}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.stat span{font-size:40px;font-weight:900;color:#0066ff}.stat p{margin:4px 0;color:#5a718f}
+.notice{background:#e6f7e9;color:#146c2e;padding:13px;border-radius:12px}
+.badge{background:#ffe9b8;color:#8a5a00;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700;margin-left:8px}
+.table{width:100%;background:#fff;border-collapse:collapse;border-radius:16px;overflow:hidden}
+.table th,.table td{padding:13px;text-align:left;border-bottom:1px solid #e5eefc}
+pre{background:#0b1b3a;color:#cfe5ff;padding:18px;border-radius:14px;overflow:auto}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.hero h1{font-size:44px}.grid,.why ul,.stats{grid-template-columns:1fr}
+.dash{grid-template-columns:1fr}.dash aside{flex-direction:row;flex-wrap:wrap;align-items:center}}

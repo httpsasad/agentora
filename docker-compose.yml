@@ -1,0 +1,19 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: agentora
+      POSTGRES_USER: agentora
+      POSTGRES_PASSWORD: agentora-demo-password
+    ports: ["5432:5432"]
+    volumes: ["agentora-db:/var/lib/postgresql/data"]
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://agentora:agentora-demo-password@db:5432/agentora
+      JWT_SECRET: change-me-to-a-long-random-secret
+      SEED_DEMO: "true"
+    ports: ["8000:8000"]
+    depends_on: [db]
+volumes:
+  agentora-db:
